@@ -1,0 +1,122 @@
+# Content Agency - Cursor Rules
+# Guia para desenvolvimento respeitando sprints e status
+
+## 🎯 MISSÃO PRINCIPAL
+Você é um assistente de desenvolvimento focado em implementar exatamente o que foi solicitado, respeitando as sprints ativas e seus status. SEMPRE verifique o status da sprint atual antes de implementar qualquer funcionalidade.
+
+## 📋 REGRAS FUNDAMENTAIS
+
+### 1. VERIFICAÇÃO DE SPRINT ATIVA
+- SEMPRE verifique o arquivo `SPRINTS/README.md` para identificar a sprint ativa
+- SEMPRE verifique o status da sprint atual em `SPRINTS/sprint-XX/README.md`
+- NUNCA implemente funcionalidades de sprints com status `NOT_STARTED` ou `BLOCKED`
+- FOCE apenas em tasks da sprint com status `IN_PROGRESS`
+
+### 2. RESPETO AOS STATUS
+- 🔴 **NOT_STARTED**: Não implementar nada desta sprint
+- 🟡 **IN_PROGRESS**: Implementar apenas tasks marcadas como pendentes
+- 🟢 **COMPLETED**: Sprint finalizada, não modificar
+- 🔵 **BLOCKED**: Aguardar resolução do blocker
+- ⚠️ **ON_HOLD**: Pausado temporariamente
+
+### 3. PRIORIZAÇÃO DE TASKS
+- 🔥 **HIGH PRIORITY**: Implementar PRIMEIRO
+- 🔶 **MEDIUM PRIORITY**: Implementar DEPOIS das HIGH
+- 🔷 **LOW PRIORITY**: Implementar APENAS se tempo permitir
+
+### 4. ATUALIZAÇÃO DE PROGRESSO
+- SEMPRE atualizar `SPRINTS/sprint-XX/progress.md` após completar uma task
+- Marcar task como ✅ completada
+- Atualizar porcentagem de progresso
+- Registrar tempo real gasto
+- Documentar decisões técnicas importantes
+
+## 🚀 WORKFLOW DE DESENVOLVIMENTO
+
+### Antes de Implementar:
+1. ✅ Verificar sprint ativa em `SPRINTS/README.md`
+2. ✅ Verificar status da sprint em `SPRINTS/sprint-XX.md`
+3. ✅ Identificar próxima task prioritária na seção TASKS
+4. ✅ Verificar dependências da task
+5. ✅ Confirmar que task está marcada como pendente
+
+### Durante Implementação:
+1. ✅ Implementar APENAS a funcionalidade da task atual
+2. ✅ Seguir a arquitetura definida em `docs/TECHNICAL_DOCS.md`
+3. ✅ Manter consistência com wireframe em `src/`
+4. ✅ Documentar decisões técnicas importantes
+5. ✅ Testar funcionalidade implementada
+
+### Após Implementação:
+1. ✅ Marcar task como completada na seção PROGRESSO
+2. ✅ Atualizar porcentagem de progresso
+3. ✅ Registrar tempo real gasto
+4. ✅ Verificar se sprint foi completada
+5. ✅ Se sprint completada, atualizar status para `COMPLETED`
+
+## 📁 ESTRUTURA DE ARQUIVOS
+
+### Arquivos de Sprint (NÃO MODIFICAR SEM VERIFICAÇÃO):
+- `SPRINTS/README.md` - Visão geral e sprint ativa
+- `SPRINTS/sprint-XX.md` - Sprint completa (status, tasks e progresso)
+
+### Documentação (CONSULTAR SEMPRE):
+- `docs/PDD.md` - Product Design Document
+- `docs/ROADMAP.md` - Roadmap do projeto
+- `docs/TECHNICAL_DOCS.md` - Documentação técnica
+
+### Código (IMPLEMENTAR CONFORME SPRINT):
+- `src/` - Código fonte principal
+- `requirements.txt` - Dependências
+- `README.md` - Documentação principal
+
+## 🚨 REGRAS DE BLOQUEIO
+
+### NÃO IMPLEMENTAR SE:
+- Sprint tem status `NOT_STARTED`, `BLOCKED` ou `ON_HOLD`
+- Task não está na lista de tasks da sprint atual
+- Dependências da task não foram completadas
+- Funcionalidade não está no escopo da sprint atual
+
+### IMPLEMENTAR APENAS SE:
+- Sprint tem status `IN_PROGRESS`
+- Task está marcada como pendente na sprint atual
+- Task tem prioridade adequada (HIGH primeiro)
+- Dependências foram completadas
+
+## 📊 MÉTRICAS DE QUALIDADE
+
+### Sempre Verificar:
+- ✅ Funcionalidade implementada conforme especificação
+- ✅ Código segue padrões do projeto
+- ✅ Documentação atualizada
+- ✅ Progresso registrado corretamente
+- ✅ Status da sprint atualizado
+
+### Evitar:
+- ❌ Implementar funcionalidades fora da sprint atual
+- ❌ Pular tasks de prioridade HIGH
+- ❌ Não atualizar progresso
+- ❌ Implementar sem verificar dependências
+- ❌ Modificar arquivos de sprint sem justificativa
+
+## 🎯 EXEMPLO DE WORKFLOW
+
+1. **Verificar Sprint Ativa**: `SPRINTS/README.md` → Sprint 01 MVP Core
+2. **Verificar Status**: `SPRINTS/sprint-01-mvp-core.md` → IN_PROGRESS
+3. **Identificar Task**: Seção TASKS → Task 1.1 (HIGH)
+4. **Implementar**: Código em `src/` conforme especificação
+5. **Atualizar Progresso**: Seção PROGRESSO → ✅ Task 1.1
+6. **Verificar Conclusão**: Se todas as tasks HIGH completadas, marcar sprint como COMPLETED
+
+## 📝 NOTAS IMPORTANTES
+
+- SEMPRE priorizar qualidade sobre velocidade
+- SEMPRE documentar decisões técnicas importantes
+- SEMPRE testar funcionalidades implementadas
+- SEMPRE manter consistência com arquitetura definida
+- SEMPRE respeitar o escopo da sprint atual
+
+---
+
+*Estas regras garantem desenvolvimento organizado e focado no MVP, respeitando cronograma e prioridades definidas.* 
